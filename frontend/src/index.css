@@ -1,0 +1,50 @@
+@import "@fontsource/manrope/400.css";
+@import "@fontsource/manrope/500.css";
+@import "@fontsource/manrope/600.css";
+@import "@fontsource/manrope/700.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #172033;
+  background:
+    radial-gradient(circle at top left, rgba(223, 241, 235, 0.9), transparent 34%),
+    radial-gradient(circle at right, rgba(188, 79, 53, 0.12), transparent 30%),
+    #f7f1e4;
+  font-family: "Manrope", "Segoe UI Variable Text", "Segoe UI", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply min-h-screen bg-sand text-ink antialiased;
+  margin: 0;
+  min-width: 320px;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+::selection {
+  background: rgba(24, 78, 75, 0.22);
+}
+
+.glass-card {
+  @apply rounded-[28px] border border-white/70 bg-white/75 shadow-soft shadow-slate-900/10 backdrop-blur-xl;
+}
+
+.dotted-grid {
+  background-image:
+    radial-gradient(circle at 1px 1px, rgba(23, 32, 51, 0.09) 1px, transparent 0);
+  background-size: 18px 18px;
+}
+
+.page-shell {
+  background-image:
+    linear-gradient(180deg, rgba(255, 255, 255, 0.46), rgba(255, 255, 255, 0.18));
+}

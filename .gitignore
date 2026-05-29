@@ -1,0 +1,33 @@
+# Node / frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Python / backend
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Environment files
+.env
+backend/.env
+frontend/.env
+
+# Runtime storage
+backend/storage/sessions/
+backend/storage/workspaces/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
